@@ -1,0 +1,4 @@
+storeFile=/absolute/path/to/aiharumanis-upload.jks
+storePassword=
+keyAlias=upload
+keyPassword=

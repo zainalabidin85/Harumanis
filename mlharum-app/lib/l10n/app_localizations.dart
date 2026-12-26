@@ -155,7 +155,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateRequiredBody.
   ///
   /// In en, this message translates to:
-  /// **'Ai-Harumanis v{version} is required. Download the latest APK to continue.'**
+  /// **'Ai-Harumanis v{version} is required. Update from Google Play to continue.'**
   String updateRequiredBody(String version);
 
   /// No description provided for @updateAvailableBody.
@@ -185,7 +185,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateDownload.
   ///
   /// In en, this message translates to:
-  /// **'Download'**
+  /// **'Update'**
   String get updateDownload;
 
   /// No description provided for @loginErrorBuyerAccount.
@@ -2017,6 +2017,78 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{cm} cm'**
   String handSpanValue(String cm);
+
+  /// No description provided for @privacyPolicy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy Policy'**
+  String get privacyPolicy;
+
+  /// No description provided for @registerPrivacyNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'By registering you agree to the Privacy Policy.'**
+  String get registerPrivacyNotice;
+
+  /// No description provided for @deleteAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete account'**
+  String get deleteAccount;
+
+  /// No description provided for @deleteAccountBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account, farms, trees, fruit records, farm photos, orders and reviews will be deleted immediately. They cannot be recovered.'**
+  String get deleteAccountBody;
+
+  /// No description provided for @deleteAccountBeli.
+  ///
+  /// In en, this message translates to:
+  /// **'This also deletes your Beli Harumanis account with the same email.'**
+  String get deleteAccountBeli;
+
+  /// No description provided for @deleteAccountPasswordPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your password to confirm'**
+  String get deleteAccountPasswordPrompt;
+
+  /// No description provided for @deleteAccountButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete permanently'**
+  String get deleteAccountButton;
+
+  /// No description provided for @deleteAccountWrongPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong password.'**
+  String get deleteAccountWrongPassword;
+
+  /// No description provided for @deleteAccountPaidOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'You have a paid order that is not settled yet. Contact admin@unitani.com.'**
+  String get deleteAccountPaidOrder;
+
+  /// No description provided for @deleteAccountStaff.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff accounts are deleted by the admin. Contact admin@unitani.com.'**
+  String get deleteAccountStaff;
+
+  /// No description provided for @deleteAccountFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not delete the account. Check your connection and try again.'**
+  String get deleteAccountFailed;
+
+  /// No description provided for @deleteAccountDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account has been deleted.'**
+  String get deleteAccountDone;
 }
 
 class _AppLocalizationsDelegate

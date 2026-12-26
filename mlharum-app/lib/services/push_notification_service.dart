@@ -75,6 +75,17 @@ class PushNotificationService {
     }
   }
 
+  /// After account deletion: stop this phone receiving pushes and let the next
+  /// login register again.
+  static Future<void> forgetToken() async {
+    _tokenRegisteredThisSession = false;
+    try {
+      await FirebaseMessaging.instance.deleteToken();
+    } catch (e) {
+      debugPrint('[PushNotificationService] deleteToken failed: $e');
+    }
+  }
+
   static void _showForegroundNotification(RemoteMessage message) {
     final notification = message.notification;
     if (notification == null) return;

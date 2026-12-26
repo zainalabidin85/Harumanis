@@ -37,7 +37,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String updateRequiredBody(String version) {
-    return 'Ai-Harumanis v$version diperlukan. Muat turun APK terkini untuk meneruskan.';
+    return 'Ai-Harumanis v$version diperlukan. Kemas kini dari Google Play untuk meneruskan.';
   }
 
   @override
@@ -55,7 +55,7 @@ class AppLocalizationsMs extends AppLocalizations {
   String get updateOk => 'OK';
 
   @override
-  String get updateDownload => 'Muat turun';
+  String get updateDownload => 'Kemas kini';
 
   @override
   String get loginErrorBuyerAccount =>
@@ -1129,4 +1129,47 @@ class AppLocalizationsMs extends AppLocalizations {
   String handSpanValue(String cm) {
     return '$cm cm';
   }
+
+  @override
+  String get privacyPolicy => 'Dasar Privasi';
+
+  @override
+  String get registerPrivacyNotice =>
+      'Dengan mendaftar, anda bersetuju dengan Dasar Privasi.';
+
+  @override
+  String get deleteAccount => 'Padam akaun';
+
+  @override
+  String get deleteAccountBody =>
+      'Akaun, kebun, pokok, rekod buah, gambar kebun, pesanan dan ulasan anda akan dipadam serta-merta. Ia tidak boleh dipulihkan.';
+
+  @override
+  String get deleteAccountBeli =>
+      'Ini turut memadam akaun Beli Harumanis anda dengan e-mel yang sama.';
+
+  @override
+  String get deleteAccountPasswordPrompt =>
+      'Masukkan kata laluan untuk mengesahkan';
+
+  @override
+  String get deleteAccountButton => 'Padam selama-lamanya';
+
+  @override
+  String get deleteAccountWrongPassword => 'Kata laluan salah.';
+
+  @override
+  String get deleteAccountPaidOrder =>
+      'Anda ada pesanan berbayar yang belum selesai. Hubungi admin@unitani.com.';
+
+  @override
+  String get deleteAccountStaff =>
+      'Akaun kakitangan dipadam oleh admin. Hubungi admin@unitani.com.';
+
+  @override
+  String get deleteAccountFailed =>
+      'Akaun tidak dapat dipadam. Semak sambungan anda dan cuba lagi.';
+
+  @override
+  String get deleteAccountDone => 'Akaun anda telah dipadam.';
 }

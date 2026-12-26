@@ -10,6 +10,7 @@ import 'session_service.dart';
 
 class ApiService {
   static const _baseUrl = 'https://mlharum.unitani.com';
+  static const privacyUrl = '$_baseUrl/privacy';
 
   static Dio _dio() => Dio(BaseOptions(
         baseUrl: _baseUrl,
@@ -86,6 +87,11 @@ class ApiService {
   static Future<void> updateKnuckleSpan(double cm) async {
     final dio = await _authDio();
     await dio.patch('/auth/me', data: {'knuckle_span_cm': cm});
+  }
+
+  static Future<void> deleteAccount(String password) async {
+    final dio = await _authDio();
+    await dio.post('/auth/me/delete', data: {'password': password});
   }
 
   static Future<void> forgotPassword(String email) async {

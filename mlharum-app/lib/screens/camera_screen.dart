@@ -33,7 +33,7 @@ class _CameraScreenState extends State<CameraScreen> {
     final cameras = await availableCameras();
     if (cameras.isEmpty) return;
     _controller =
-        CameraController(cameras.first, ResolutionPreset.high);
+        CameraController(cameras.first, ResolutionPreset.high, enableAudio: false);
     await _controller!.initialize();
     if (mounted) setState(() {});
   }

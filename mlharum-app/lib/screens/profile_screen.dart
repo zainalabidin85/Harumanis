@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:package_info_plus/package_info_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../l10n/l10n.dart';
 import '../services/api_service.dart';
 import '../services/auth_service.dart';
@@ -10,6 +11,7 @@ import '../services/hand_span_service.dart';
 import '../services/locale_service.dart';
 import '../theme.dart';
 import '../widgets/page_route.dart';
+import 'delete_account_screen.dart';
 import 'hand_span_screen.dart';
 
 class ProfileScreen extends StatefulWidget {
@@ -674,6 +676,24 @@ class _ProfileScreenState extends State<ProfileScreen> {
                             child: CircularProgressIndicator(
                                 color: Colors.white, strokeWidth: 2.5))
                         : Text(context.l10n.profileSaveButton),
+                  ),
+                  const SizedBox(height: 16),
+                  TextButton(
+                    onPressed: () => launchUrl(
+                      Uri.parse(ApiService.privacyUrl),
+                      mode: LaunchMode.externalApplication,
+                    ),
+                    child: Text(context.l10n.privacyPolicy,
+                        style: GoogleFonts.poppins(
+                            fontSize: 13, color: kGreenPrimary)),
+                  ),
+                  TextButton(
+                    onPressed: _saving
+                        ? null
+                        : () => Navigator.push(context,
+                            FadeSlideRoute(page: const DeleteAccountScreen())),
+                    child: Text(context.l10n.deleteAccount,
+                        style: GoogleFonts.poppins(fontSize: 13, color: kRed)),
                   ),
                   const SizedBox(height: 8),
                   Center(

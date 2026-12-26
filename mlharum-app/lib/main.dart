@@ -126,7 +126,7 @@ class _VersionGateState extends State<VersionGate> {
             ),
             TextButton(
               onPressed: () => launchUrl(
-                Uri.parse(VersionService.apkUrl),
+                Uri.parse(VersionService.storeUrl),
                 mode: LaunchMode.externalApplication,
               ),
               style: TextButton.styleFrom(foregroundColor: kGreenPrimary),

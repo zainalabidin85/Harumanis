@@ -12,8 +12,9 @@ class VersionStatus {
 class VersionService {
   static const _baseUrl = 'https://mlharum.unitani.com';
   static const _appKey = 'ai_harumanis';
-  static const apkUrl =
-      'https://pub-09d17b214a8449658a27e1cbecccb5ab.r2.dev/Ai-Harumanis.apk';
+  /// Play policy: the app may only be updated through Google Play, never from an APK link.
+  static const storeUrl =
+      'https://play.google.com/store/apps/details?id=my.aiharum.aiharum';
 
   static Future<VersionStatus> check() async {
     try {

@@ -3,6 +3,7 @@ import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../services/api_service.dart';
 import '../services/auth_service.dart';
 import '../services/locale_service.dart';
@@ -568,6 +569,21 @@ class _LoginScreenState extends State<LoginScreen>
                     prefixIcon: Icon(Icons.lock_outline),
                   ),
                   obscureText: true,
+                ),
+                const SizedBox(height: 12),
+                InkWell(
+                  onTap: () => launchUrl(
+                    Uri.parse(ApiService.privacyUrl),
+                    mode: LaunchMode.externalApplication,
+                  ),
+                  child: Text(
+                    context.l10n.registerPrivacyNotice,
+                    style: GoogleFonts.poppins(
+                      fontSize: 12,
+                      color: kGreenPrimary,
+                      decoration: TextDecoration.underline,
+                    ),
+                  ),
                 ),
                 if (dialogError != null) ...[
                   const SizedBox(height: 10),

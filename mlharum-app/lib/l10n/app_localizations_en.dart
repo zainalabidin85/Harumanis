@@ -37,7 +37,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String updateRequiredBody(String version) {
-    return 'Ai-Harumanis v$version is required. Download the latest APK to continue.';
+    return 'Ai-Harumanis v$version is required. Update from Google Play to continue.';
   }
 
   @override
@@ -55,7 +55,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get updateOk => 'OK';
 
   @override
-  String get updateDownload => 'Download';
+  String get updateDownload => 'Update';
 
   @override
   String get loginErrorBuyerAccount =>
@@ -1126,4 +1126,46 @@ class AppLocalizationsEn extends AppLocalizations {
   String handSpanValue(String cm) {
     return '$cm cm';
   }
+
+  @override
+  String get privacyPolicy => 'Privacy Policy';
+
+  @override
+  String get registerPrivacyNotice =>
+      'By registering you agree to the Privacy Policy.';
+
+  @override
+  String get deleteAccount => 'Delete account';
+
+  @override
+  String get deleteAccountBody =>
+      'Your account, farms, trees, fruit records, farm photos, orders and reviews will be deleted immediately. They cannot be recovered.';
+
+  @override
+  String get deleteAccountBeli =>
+      'This also deletes your Beli Harumanis account with the same email.';
+
+  @override
+  String get deleteAccountPasswordPrompt => 'Enter your password to confirm';
+
+  @override
+  String get deleteAccountButton => 'Delete permanently';
+
+  @override
+  String get deleteAccountWrongPassword => 'Wrong password.';
+
+  @override
+  String get deleteAccountPaidOrder =>
+      'You have a paid order that is not settled yet. Contact admin@unitani.com.';
+
+  @override
+  String get deleteAccountStaff =>
+      'Staff accounts are deleted by the admin. Contact admin@unitani.com.';
+
+  @override
+  String get deleteAccountFailed =>
+      'Could not delete the account. Check your connection and try again.';
+
+  @override
+  String get deleteAccountDone => 'Your account has been deleted.';
 }

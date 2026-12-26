@@ -31,7 +31,7 @@ class _PulpCameraScreenState extends State<PulpCameraScreen> {
       setState(() => _error = context.l10n.pulpErrorNoCamera);
       return;
     }
-    _controller = CameraController(cameras.first, ResolutionPreset.high);
+    _controller = CameraController(cameras.first, ResolutionPreset.high, enableAudio: false);
     await _controller!.initialize();
     if (mounted) setState(() {});
   }

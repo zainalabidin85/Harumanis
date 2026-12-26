@@ -9,7 +9,7 @@
   "stageUnknown": "Unknown",
   "updateRequiredTitle": "Update Required",
   "updateAvailableTitle": "Update Available",
-  "updateRequiredBody": "Ai-Harumanis v{version} is required. Download the latest APK to continue.",
+  "updateRequiredBody": "Ai-Harumanis v{version} is required. Update from Google Play to continue.",
   "@updateRequiredBody": {
     "placeholders": {
       "version": {
@@ -28,7 +28,7 @@
   "updateLater": "Later",
   "updateExit": "Exit",
   "updateOk": "OK",
-  "updateDownload": "Download",
+  "updateDownload": "Update",
   "loginErrorBuyerAccount": "This account is registered as a buyer. Please use the Beli Harumanis app.",
   "loginErrorInvalidCredentials": "Invalid email or password",
   "loginErrorNoConnection": "Cannot reach server. Check your connection.",
@@ -721,5 +721,17 @@
         "type": "String"
       }
     }
-  }
+  },
+  "privacyPolicy": "Privacy Policy",
+  "registerPrivacyNotice": "By registering you agree to the Privacy Policy.",
+  "deleteAccount": "Delete account",
+  "deleteAccountBody": "Your account, farms, trees, fruit records, farm photos, orders and reviews will be deleted immediately. They cannot be recovered.",
+  "deleteAccountBeli": "This also deletes your Beli Harumanis account with the same email.",
+  "deleteAccountPasswordPrompt": "Enter your password to confirm",
+  "deleteAccountButton": "Delete permanently",
+  "deleteAccountWrongPassword": "Wrong password.",
+  "deleteAccountPaidOrder": "You have a paid order that is not settled yet. Contact admin@unitani.com.",
+  "deleteAccountStaff": "Staff accounts are deleted by the admin. Contact admin@unitani.com.",
+  "deleteAccountFailed": "Could not delete the account. Check your connection and try again.",
+  "deleteAccountDone": "Your account has been deleted."
 }

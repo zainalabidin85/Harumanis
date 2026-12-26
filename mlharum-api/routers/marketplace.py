@@ -41,8 +41,9 @@ def _build_farm_summary(farm: Farm, db: Session) -> dict:
         "farm_id": farm.id,
         "farm_name": farm.name,
         "location": farm.location,
-        "gps_lat": float(farm.gps_lat) if farm.gps_lat else None,
-        "gps_lng": float(farm.gps_lng) if farm.gps_lng else None,
+        # Positions are for the owner only; the keys stay for installed Beli apps.
+        "gps_lat": None,
+        "gps_lng": None,
         "farmer_name": farm.owner.name,
         "farmer_verified": farm.owner.is_verified,
         "price_per_kg": float(farm.price_per_kg) if farm.price_per_kg else None,
@@ -80,8 +81,8 @@ def get_public_farm(farm_id: int, db: Session = Depends(get_db), _: User = Depen
         stages = [f.growth_stage for f in active_fruits if f.growth_stage]
         tree_data.append(TreeDashboard(
             tree_number=tree.tree_number,
-            gps_lat=float(tree.gps_lat) if tree.gps_lat else None,
-            gps_lng=float(tree.gps_lng) if tree.gps_lng else None,
+            gps_lat=None,
+            gps_lng=None,
             fruit_count=len(active_fruits),
             earliest_harvest_date=min(harvest_dates) if harvest_dates else None,
             growth_stage=max(set(stages), key=stages.count) if stages else None,

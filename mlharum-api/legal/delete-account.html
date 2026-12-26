@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Padam akaun Ai-Harumanis / Delete account</title>
+<style>
+  body{margin:0;background:#f6faf7;color:#1f2937;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+  h1{font-size:1.6rem;line-height:1.25;color:#0a2e17} h2{font-size:1.1rem;margin-top:1.8em;color:#0a2e17}
+  a{color:#15803d} li{margin:.35em 0} hr{border:0;border-top:1px solid #d1d5db;margin:48px 0}
+  label{display:block;margin:16px 0 4px;font-weight:600}
+  input[type=email],input[type=password]{box-sizing:border-box;width:100%;padding:12px;border:1px solid #9ca3af;border-radius:8px;font:inherit}
+  .check{display:flex;gap:10px;align-items:flex-start;font-weight:400} .check input{margin-top:6px}
+  button{margin-top:20px;width:100%;padding:14px;border:0;border-radius:8px;background:#b91c1c;color:#fff;font:600 1rem system-ui,sans-serif;cursor:pointer}
+  .notice{padding:12px 16px;border-radius:8px} .ok{background:#dcfce7;color:#14532d} .err{background:#fee2e2;color:#7f1d1d}
+</style>
+</head>
+<body><main>
+<h1>Padam akaun Ai-Harumanis<br/><span lang="en">Delete your Ai-Harumanis account</span></h1>
+<!--NOTICE-->
+<p>Akaun, kebun, pokok, rekod buah, gambar kebun, pesanan, ulasan dan token notifikasi anda dipadam serta-merta. Ia tidak boleh dipulihkan. Akaun Beli Harumanis dengan e-mel yang sama ialah akaun yang sama.</p>
+<p lang="en">Your account, farms, trees, fruit records, farm photos, orders, reviews and notification token are deleted immediately. They cannot be recovered. A Beli Harumanis account with the same email is the same account.</p>
+<form method="post" action="/delete-account">
+  <label for="email">E-mel / <span lang="en">Email</span></label>
+  <input id="email" name="email" type="email" autocomplete="username" required/>
+  <label for="password">Kata laluan / <span lang="en">Password</span></label>
+  <input id="password" name="password" type="password" autocomplete="current-password" required/>
+  <label class="check"><input type="checkbox" name="confirm" value="yes" required/><span>Saya faham semua data saya akan dipadam selama-lamanya. / <span lang="en">I understand all my data will be permanently deleted.</span></span></label>
+  <button type="submit">Padam akaun / <span lang="en">Delete account</span></button>
+</form>
+<p>Lupa kata laluan? Tetapkan semula di skrin log masuk aplikasi, atau e-mel <a href="mailto:admin@unitani.com">admin@unitani.com</a> daripada alamat e-mel akaun anda.</p>
+<p lang="en">Forgot your password? Reset it on the app's login screen, or email <a href="mailto:admin@unitani.com">admin@unitani.com</a> from your account's email address.</p>
+<p><a href="/privacy">Dasar Privasi / <span lang="en">Privacy Policy</span></a></p>
+</main></body>
+</html>

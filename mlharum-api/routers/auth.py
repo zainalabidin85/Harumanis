@@ -4,9 +4,10 @@ from fastapi import APIRouter, Depends, HTTPException, Request, status
 from sqlalchemy.orm import Session
 from database import get_db
 from models.user import User
-from schemas import UserRegister, UserLogin, TokenResponse, ForgotPasswordRequest, ResetPasswordRequest, UserProfileResponse, UserProfileUpdate, DeviceTokenRegister
+from schemas import UserRegister, UserLogin, TokenResponse, ForgotPasswordRequest, ResetPasswordRequest, UserProfileResponse, UserProfileUpdate, DeviceTokenRegister, DeleteAccountRequest
 from auth_utils import hash_password, verify_password, create_access_token, renew_access_token, generate_otp, send_reset_email, get_current_user
 from models.device_token import DeviceToken
+from services.account_deletion import DeletionBlocked, delete_account
 from limiter import limiter
 
 logger = logging.getLogger(__name__)
@@ -99,6 +100,23 @@ def update_me(
     db.commit()
     db.refresh(current_user)
     return current_user
+
+
+@router.post("/me/delete", status_code=status.HTTP_204_NO_CONTENT)
+@limiter.limit("10/minute")
+def delete_me(
+    request: Request,
+    payload: DeleteAccountRequest,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    if not verify_password(payload.password, current_user.password_hash):
+        # Not 401: the app treats 401 on an authenticated call as an expired session.
+        raise HTTPException(status_code=400, detail="wrong_password")
+    try:
+        delete_account(current_user, db)
+    except DeletionBlocked as exc:
+        raise HTTPException(status_code=409, detail=exc.reason)
 
 
 @router.post("/me/device-token", status_code=200)

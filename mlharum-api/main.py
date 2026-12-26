@@ -6,7 +6,7 @@ from slowapi import _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 from slowapi.middleware import SlowAPIMiddleware
 from routers import auth, farms, detection, dashboard, training, analyze, marketplace, orders, admin, fruits
-from routers import farm_images, testimonials, doa, announcements
+from routers import farm_images, testimonials, doa, announcements, legal
 from services.yolo_service import load_model as load_yolo
 from services.mediapipe_service import load_model as load_mediapipe
 from services import push_service
@@ -44,6 +44,7 @@ app.include_router(fruits.router, prefix="/trees", tags=["fruits"])
 app.include_router(testimonials.router, prefix="/farms", tags=["reviews"])
 app.include_router(doa.router, prefix="/doa", tags=["doa"])
 app.include_router(announcements.router, prefix="/announcements", tags=["announcements"])
+app.include_router(legal.router, tags=["legal"])
 
 
 def _harvest_reminder_tick():

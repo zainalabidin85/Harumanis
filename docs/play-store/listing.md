@@ -125,8 +125,13 @@ First release on Google Play.
 | Website | https://mlharum.unitani.com |
 | Privacy policy | https://mlharum.unitani.com/privacy |
 
-## Images still needed
+## Images
 
-- Icon: 512 × 512 PNG. Resize `mlharum-app/assets/images/app_icon.png` (1024 × 1024).
-- Feature graphic: 1024 × 500, JPEG or 24-bit PNG with no transparency.
+Ready, in `docs/play-store/images/` (PNG files are gitignored, so they are only on this computer):
+
+- Icon: `icon-512.png`
+- Feature graphic: `feature-graphic-ms.png` for Bahasa Malaysia, `feature-graphic-en.png` for English
+
+Still needed:
+
 - Phone screenshots: at least 2, each side 320 to 3840 px, long side no more than 2.3 times the short side. Suggested screens: scan camera, scan result, tree list, satellite map, pulp result. Use a demo farm so no real farmer's name or location shows.

@@ -11,6 +11,7 @@ class Settings(BaseSettings):
     yolo_model_path: str = "./weights/mango_yolov8.pt"
     yolo_base_model_path: str = "./weights/yolov8n.pt"
     hand_landmarker_path: str = "./weights/hand_landmarker.task"
+    hand_landmarker_gpu: bool = True   # falls back to CPU by itself; false forces CPU
     avg_knuckle_width_cm: float = 1.8
     bagging_min_size_cm: float = 4.0   # DOA Bagging stage lower bound (40mm) — start of bagging window
     bagging_max_size_cm: float = 4.5   # DOA Bagging stage upper bound (45mm) — end of bagging window

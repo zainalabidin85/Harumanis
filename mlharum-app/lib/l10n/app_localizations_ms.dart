@@ -1172,4 +1172,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get deleteAccountDone => 'Akaun anda telah dipadam.';
+
+  @override
+  String get homeNotGovernment => 'Bukan aplikasi rasmi kerajaan';
 }

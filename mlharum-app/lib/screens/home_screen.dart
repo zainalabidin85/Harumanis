@@ -132,7 +132,7 @@ class _HomeScreenState extends State<HomeScreen>
           slivers: [
             // ── Collapsing hero header ───────────────────────────────────
             SliverAppBar(
-              expandedHeight: 200,
+              expandedHeight: 236,
               pinned: true,
               stretch: true,
               backgroundColor: kGreenPrimary,
@@ -174,7 +174,8 @@ class _HomeScreenState extends State<HomeScreen>
                   ),
                   child: SafeArea(
                     child: Padding(
-                      padding: const EdgeInsets.fromLTRB(24, 16, 80, 0),
+                      // The bottom gap is where the pinned title sits when expanded.
+                      padding: const EdgeInsets.fromLTRB(24, 16, 80, 60),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         mainAxisAlignment: MainAxisAlignment.center,
@@ -199,12 +200,16 @@ class _HomeScreenState extends State<HomeScreen>
                                 child: Image.asset('assets/images/app_logo.png'),
                               ),
                               const SizedBox(width: 12),
-                              Text(
-                                _farmName.isNotEmpty ? _farmName : 'Ai-Harumanis',
-                                style: GoogleFonts.poppins(
-                                  fontSize: 22,
-                                  fontWeight: FontWeight.bold,
-                                  color: Colors.white,
+                              Flexible(
+                                child: Text(
+                                  _farmName.isNotEmpty ? _farmName : 'Ai-Harumanis',
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: GoogleFonts.poppins(
+                                    fontSize: 22,
+                                    fontWeight: FontWeight.bold,
+                                    color: Colors.white,
+                                  ),
                                 ),
                               ),
                             ],
@@ -323,6 +328,13 @@ class _HomeScreenState extends State<HomeScreen>
                   Center(
                     child: Text(
                       'UniMAP × DOA Perlis',
+                      style: GoogleFonts.poppins(
+                          fontSize: 11, color: kText3),
+                    ),
+                  ),
+                  Center(
+                    child: Text(
+                      context.l10n.homeNotGovernment,
                       style: GoogleFonts.poppins(
                           fontSize: 11, color: kText3),
                     ),
@@ -611,12 +623,14 @@ class _FeatureCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Row(children: [
-                    Text(
-                      label,
-                      style: GoogleFonts.poppins(
-                        fontSize: 16,
-                        fontWeight: FontWeight.w600,
-                        color: kText1,
+                    Flexible(
+                      child: Text(
+                        label,
+                        style: GoogleFonts.poppins(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w600,
+                          color: kText1,
+                        ),
                       ),
                     ),
                     if (badge != null) ...[

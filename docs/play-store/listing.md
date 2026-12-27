@@ -131,8 +131,8 @@ Ready, in `docs/play-store/images/` (PNG files are gitignored, so they are only 
 
 - Icon: `icon-512.png`
 - Feature graphic: `feature-graphic-ms.png` for Bahasa Malaysia, `feature-graphic-en.png` for English
-- Phone screenshots: `screenshot-ms-1` to `3` and `screenshot-en-1` to `3`, taken from 1.12.0 with the demo farm
+- Phone screenshots: `screenshot-ms-1` to `4` and `screenshot-en-1` to `4`, taken from 1.12.0 with the demo farm
 
-Worth adding later: a real scan result and a pulp result, which need a mango in front of the camera. Retake the map screenshot once the zoom buttons and the Google logo no longer sit behind the phone's navigation buttons.
+Worth adding later: a real scan result and a pulp result, which need a mango in front of the camera.
 
 The demo login for Google's reviewers is not in this repo. Refresh the account after 1 January with `mlharum-api/scripts/seed_demo_account.py`.

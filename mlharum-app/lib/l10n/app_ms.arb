@@ -331,5 +331,6 @@
   "deleteAccountPaidOrder": "Anda ada pesanan berbayar yang belum selesai. Hubungi admin@unitani.com.",
   "deleteAccountStaff": "Akaun kakitangan dipadam oleh admin. Hubungi admin@unitani.com.",
   "deleteAccountFailed": "Akaun tidak dapat dipadam. Semak sambungan anda dan cuba lagi.",
-  "deleteAccountDone": "Akaun anda telah dipadam."
+  "deleteAccountDone": "Akaun anda telah dipadam.",
+  "homeNotGovernment": "Bukan aplikasi rasmi kerajaan"
 }

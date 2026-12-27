@@ -2089,6 +2089,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your account has been deleted.'**
   String get deleteAccountDone;
+
+  /// No description provided for @homeNotGovernment.
+  ///
+  /// In en, this message translates to:
+  /// **'Not an official government app'**
+  String get homeNotGovernment;
 }
 
 class _AppLocalizationsDelegate

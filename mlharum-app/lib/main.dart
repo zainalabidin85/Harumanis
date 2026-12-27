@@ -14,6 +14,7 @@ import 'services/push_notification_service.dart';
 import 'services/session_service.dart';
 import 'services/version_service.dart';
 import 'theme.dart';
+import 'widgets/above_navigation_bar.dart';
 
 final navigatorKey = GlobalKey<NavigatorState>();
 
@@ -59,6 +60,7 @@ class AiHarumApp extends StatelessWidget {
         locale: LocaleController.instance.locale,
         localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
+        builder: aboveNavigationBar,
         home: VersionGate(
           child: loggedIn ? const HomeScreen() : const LoginScreen(),
         ),

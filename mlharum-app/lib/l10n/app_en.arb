@@ -733,5 +733,6 @@
   "deleteAccountPaidOrder": "You have a paid order that is not settled yet. Contact admin@unitani.com.",
   "deleteAccountStaff": "Staff accounts are deleted by the admin. Contact admin@unitani.com.",
   "deleteAccountFailed": "Could not delete the account. Check your connection and try again.",
-  "deleteAccountDone": "Your account has been deleted."
+  "deleteAccountDone": "Your account has been deleted.",
+  "homeNotGovernment": "Not an official government app"
 }

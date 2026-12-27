@@ -1168,4 +1168,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get deleteAccountDone => 'Your account has been deleted.';
+
+  @override
+  String get homeNotGovernment => 'Not an official government app';
 }

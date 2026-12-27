@@ -23,8 +23,8 @@ from models.user import User
 from services.harvest_predictor import predict_harvest
 
 DEMO_EMAIL = "playreview@unitani.com"
-LAT, LNG = 6.4610, 100.3520
-STEP = 0.00012  # about 13 m between trees
+LAT, LNG = 6.65375, 100.26290
+STEP = 0.0002  # about 22 m between trees
 
 # Per tree: (size_cm, days since scanned, state, bagging colour)
 TREES = [
@@ -53,13 +53,13 @@ def seed(db: Session, password: str) -> User:
     db.flush()
     db.refresh(user)
 
-    for old in list(user.farms):
-        db.delete(old)
-    db.flush()
-
-    farm = Farm(user_id=user.id, name="Ladang Demo", location="Perlis, Malaysia",
-                is_public=False, total_trees=len(TREES))
+    # Keep the farm row: a signed-in app remembers its id.
+    farm = user.farms[0] if user.farms else Farm(user_id=user.id)
+    farm.name, farm.location = "Ladang Demo", "Perlis, Malaysia"
+    farm.is_public, farm.total_trees = False, len(TREES)
     db.add(farm)
+    for old in list(farm.trees):
+        db.delete(old)
     db.flush()
     for i, fruits in enumerate(TREES):
         tree = Tree(farm_id=farm.id, tree_number=f"T{i + 1:02d}",

@@ -131,7 +131,8 @@ Ready, in `docs/play-store/images/` (PNG files are gitignored, so they are only 
 
 - Icon: `icon-512.png`
 - Feature graphic: `feature-graphic-ms.png` for Bahasa Malaysia, `feature-graphic-en.png` for English
+- Phone screenshots: `screenshot-ms-1` to `3` and `screenshot-en-1` to `3`, taken from 1.12.0 with the demo farm
 
-Still needed:
+Worth adding later: a real scan result and a pulp result, which need a mango in front of the camera. Retake the map screenshot once the zoom buttons and the Google logo no longer sit behind the phone's navigation buttons.
 
-- Phone screenshots: at least 2, each side 320 to 3840 px, long side no more than 2.3 times the short side. Suggested screens: scan camera, scan result, tree list, satellite map, pulp result. Use a demo farm so no real farmer's name or location shows.
+The demo login for Google's reviewers is not in this repo. Refresh the account after 1 January with `mlharum-api/scripts/seed_demo_account.py`.

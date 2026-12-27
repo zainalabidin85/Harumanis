@@ -22,8 +22,9 @@ def test_seeding_twice_refreshes_only_the_demo_farm():
     db.add(Farm(user_id=real.id, name="Real farm"))
     db.commit()
 
-    seed(db, "password1")
+    farm_id = seed(db, "password1").farms[0].id
     user = seed(db, "password2")
+    assert user.farms[0].id == farm_id
 
     assert db.query(User).count() == db.query(Farm).count() == 2
     assert db.query(Tree).count() == 8
